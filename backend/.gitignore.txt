@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Environment file
+backend/.env
+
+# Database
+backend/*.db
+
+# Frontend
+backend/frontend/node_modules/
+backend/frontend/dist/
+
+# VS Code
+.vscode/
